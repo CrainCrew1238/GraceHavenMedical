@@ -47,6 +47,58 @@ const WeightLossPage = async () => {
       <ContentBlock
         bgColor="#fff"
         textColor="#aa9c91"
+        buttonUrl="https://www.vagaro.com/cl/pE~eymPthj14u~orkCQ2iqLTuIqTSgXS4u5Sog8O3n8="
+        buttonText={dict.memberships.plans.bella.button}
+        height={875}
+        featuredImage="/weight-loss-bella.png"
+        imagePosition="right"
+        imageWidth={600}
+        sectionContent={{
+          __html: `<h2 class='mb-4'>${dict.memberships.plans.bella.title}</h2><p>${dict.memberships.plans.bella.text}</p>`
+        }}
+      />
+      <ContentBlock
+        bgColor="#fff"
+        textColor="#aa9c91"
+        buttonUrl="https://www.vagaro.com/cl/UVUq2TqoEuxdbJSRpXhqIlEbsxxKP5rPnySmRNqzk5o="
+        buttonText={dict.memberships.plans.phentermine.button}
+        height={825}
+        featuredImage="/weight-loss-phentermine.jpg"
+        imagePosition="left"
+        imageWidth={600}
+        sectionContent={{
+          __html: `<h2 class='mb-4'>${dict.memberships.plans.phentermine.title}</h2><p>${dict.memberships.plans.phentermine.text}</p>`
+        }}
+      />
+      <ContentBlock
+        bgColor="#fff"
+        textColor="#aa9c91"
+        buttonUrl="https://www.vagaro.com/cl/LF3Dn9r1G7pGrHbuxAYiTujEM5TSDr3v5jxHiTr~88o="
+        buttonText={dict.memberships.plans.rybelsus.button}
+        height={870}
+        featuredImage="dr85cqwlh/image/upload/v1724957221/membership-content-5_xdgaf5.jpg"
+        imagePosition="right"
+        imageWidth={600}
+        sectionContent={{
+          __html: `<h2 class='mb-4'>${dict.memberships.plans.rybelsus.title}</h2><p>${dict.memberships.plans.rybelsus.text}</p>`
+        }}
+      />
+      <ContentBlock
+        bgColor="#fff"
+        textColor="#aa9c91"
+        buttonUrl="https://www.vagaro.com/cl/Vnw5RAsXydadyZ5MUkI6QEeDdsujH3bAu523IgU2ct8="
+        buttonText={dict.memberships.plans.vip.button}
+        height={980}
+        featuredImage="/weight-loss-vip.png"
+        imagePosition="left"
+        imageWidth={600}
+        sectionContent={{
+          __html: `<h2 class='mb-4'>${dict.memberships.plans.vip.title}</h2><p>${dict.memberships.plans.vip.text}</p>`
+        }}
+      />
+      <ContentBlock
+        bgColor="#fff"
+        textColor="#aa9c91"
         buttonUrl="https://www.vagaro.com/cl/-gl5b-V4wx-HuDqrItlpvYHdkVp5WSZcgYtuL5zMunk="
         buttonText={dict.weightLoss.newWave.button}
         height={750}
