@@ -1247,7 +1247,8 @@
         {
           "name": "Micah Craig, MD",
           "title": "Director médico",
-          "text": "El Dr. Micah Craig, MD, es el Director Médico de Grace Haven Medical. Es un médico con licencia de Florida que proporciona liderazgo clínico y supervisión en apoyo de los servicios aprobados de bienestar y estética de Grace Haven Medical."
+          "text": "El Dr. Micah Craig, MD, es el Director Médico de Grace Haven Medical. Es un médico con licencia de Florida que proporciona liderazgo clínico y supervisión en apoyo de los servicios aprobados de bienestar y estética de Grace Haven Medical.",
+          "imageURI": "/micah-craig.jpg"
         },
         {
           "name": "Theresa Zorn",
@@ -1280,7 +1281,7 @@
         {
           "name": "Arlyn Sieg",
           "title": "Especialista en salud masculina",
-          "imageURI": "dr85cqwlh/image/upload/v1730406944/arlyn-sieg_zvhmnu.jpg"
+          "imageURI": "/arlyn-sieg.jpg"
         }
       ]
     },
