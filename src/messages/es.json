@@ -1251,15 +1251,25 @@
           "imageURI": "/micah-craig.jpg"
         },
         {
-          "name": "Theresa Zorn",
-          "title": "APRN autónoma principal",
-          "text": "Theresa Zorn, APRN, es la APRN autónoma principal de Grace Haven Medical. Se especializa en terapias con péptidos, apoyo para el crecimiento del cabello y servicios de ultrasonido Sonic + RF, y cuenta con certificación en manejo del dolor por migraña.",
-          "imageURI": "/theresa-zorn.jpg"
-        },
-        {
           "name": "Suzy Dahdal",
           "title": "APRN",
           "imageURI": "/suzy-profile.png"
+        },
+        {
+          "name": "Theresa Zorn",
+          "title": "APRN autónoma principal",
+          "text": "Theresa Zorn, APRN, es la APRN autónoma principal de Grace Haven Medical.",
+          "imageURI": "/theresa-zorn.jpg"
+        },
+        {
+          "name": "Arlyn Sieg",
+          "title": "Especialista en salud masculina",
+          "imageURI": "/arlyn-sieg.jpg"
+        },
+        {
+          "name": "Dru Miranda",
+          "title": "Terapeuta de masaje",
+          "imageURI": "/dru-miranda.jpg"
         },
         {
           "name": "Naomi Barragan",
@@ -1268,20 +1278,10 @@
           "imageURI": "/naomi-barragan.jpg"
         },
         {
-          "name": "Dru Miranda",
-          "title": "Terapeuta de masaje licenciado",
-          "imageURI": "/dru-miranda.jpg"
-        },
-        {
           "name": "Diane Allen",
           "title": "Masaje neonatal y apoyo durante el cuarto trimestre",
           "text": "Diane Allen completó recientemente su doctorado en terapia ocupacional. Como proveedora de confianza en Tampa General durante más de 35 años, incluida su experiencia en la UCIN, Diane aporta una perspectiva centrada en la familia a los servicios de masaje neonatal y apoyo durante el cuarto trimestre de Grace Haven Medical.",
           "imageURI": "/diane-allen.jpg"
-        },
-        {
-          "name": "Arlyn Sieg",
-          "title": "Especialista en salud masculina",
-          "imageURI": "/arlyn-sieg.jpg"
         }
       ]
     },
