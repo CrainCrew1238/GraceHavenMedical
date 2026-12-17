@@ -8,7 +8,7 @@ import styles from './leadership-team.module.css';
 
 interface RosterItem {
   name: string,
-  title: string,
+  title?: string,
   text?: string,
   imageURI?: string
 }
@@ -35,7 +35,7 @@ export default function LeadershipTeam(props: LeadershipTeamProps) {
                   )
                 )}
                 <strong className={`text-center ${item.imageURI ? 'mt-3' : ''}`}>{item.name.toUpperCase()}</strong>
-                <p className="text-center">{item.title}</p>
+                {item.title && <p className="text-center">{item.title}</p>}
                 {item.text && <p className="text-center">{item.text}</p>}
               </div>
             </Col>
