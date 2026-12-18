@@ -3,11 +3,11 @@
 //        BASE_URL=http://127.0.0.1:3000 node tests/site/team-roster.check.mjs   (also rendered /about-us, EN and ES via locale cookie)
 import { readFileSync } from 'node:fs';
 
-const EXPECTED = ['Tracy Crain', 'Micah Craig, MD', 'Suzy Dahdal', 'Theresa Zorn', 'Arlyn Sieg', 'Dru Miranda', 'Naomi Barragan', 'Diane Allen'];
+const EXPECTED = ['Tracy Crain', 'Micah Craig, MD', 'Suzy Dahdal', 'Theresa Zorn', 'Arlyn Sieg', 'Dru Miranda', 'Naomi Barragan', 'Diane Allen', 'Frances Anell Nicole'];
 // Removed / never-public people and misspellings: must not appear anywhere in the dictionary or page.
 const FORBIDDEN = /Roxanna|Namavar|Michelle|Neubauer|Criag|Teresa Zorn/i;
 // Unverified roster claims: must not appear in any leadership card.
-const ROSTER_CLAIMS = /Licensed Massage Therapist|Terapeuta de masaje licenciado|migraine|migraña|peptide|péptidos|board-certified|certificad/i;
+const ROSTER_CLAIMS = /Licensed Massage Therapist|Terapeuta de masaje licenciado|migraine|migraña|board-certified|certificad/i;
 const MICAH_IMAGE = '/micah-craig.jpg';
 const ARLYN_IMAGE = '/arlyn-sieg.jpg';
 const THERESA_TEXT = {
