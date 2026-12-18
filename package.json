@@ -8,6 +8,7 @@
     "postbuild": "echo 'Build Complete. Magic 🪄'",
     "start": "next start",
     "lint": "next lint",
+    "test:roster": "node tests/site/team-roster.check.mjs",
     "test:nap": "node tests/site/canonical-nap.check.mjs",
     "test:frances": "node tests/site/frances-profile.check.mjs",
     "test:team-bios": "node tests/site/team-bios.check.mjs"

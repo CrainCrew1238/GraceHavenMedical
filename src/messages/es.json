@@ -1251,22 +1251,22 @@
           "imageURI": "/micah-craig.jpg"
         },
         {
-          "name": "Theresa Zorn",
-          "title": "APRN autónoma principal",
-          "text": "Theresa Zorn, APRN, es la APRN autónoma principal de Grace Haven Medical. Se especializa en terapias con péptidos, apoyo para el crecimiento del cabello y servicios de ultrasonido Sonic + RF, y cuenta con certificación en manejo del dolor por migraña.",
-          "imageURI": "/theresa-zorn.jpg"
-        },
-        {
           "name": "Suzy Dahdal",
           "title": "APRN",
           "text": "Suzy Dahdal, APRN, se especializa en inyecciones articulares de PRP, bienestar hormonal para hombres y mujeres, y servicios de bienestar sexual dentro de las ofertas de atención aprobadas de Grace Haven Medical.",
           "imageURI": "/suzy-profile.png"
         },
         {
-          "name": "Naomi Barragan",
-          "title": "DEM y terapeuta principal de masaje para mujeres",
-          "text": "Naomi Barragan es la DEM y terapeuta principal de masaje para mujeres de Grace Haven Medical. Se especializa en drenaje linfático, masajes deportivos y de relajación, ventosas, masajes prenatales y suecos, terapia infrarroja y terapia de luz roja.",
-          "imageURI": "/naomi-barragan.jpg"
+          "name": "Theresa Zorn",
+          "title": "APRN autónoma principal",
+          "text": "Theresa Zorn, APRN, es la APRN autónoma principal de Grace Haven Medical.",
+          "imageURI": "/theresa-zorn.jpg"
+        },
+        {
+          "name": "Arlyn Sieg",
+          "title": "Especialista en salud masculina",
+          "text": "Arlyn Sieg se especializa en ayudar a los pacientes a explorar los servicios de péptidos, GLP-1, TRT, EMS y desintoxicación iónica de pies de Grace Haven Medical. Está comprometido con una educación clara y una experiencia atenta y centrada en el servicio.",
+          "imageURI": "/arlyn-sieg.jpg"
         },
         {
           "name": "Dru Miranda",
@@ -1275,16 +1275,16 @@
           "imageURI": "/dru-miranda.jpg"
         },
         {
+          "name": "Naomi Barragan",
+          "title": "DEM y terapeuta principal de masaje para mujeres",
+          "text": "Naomi Barragan es la DEM y terapeuta principal de masaje para mujeres de Grace Haven Medical. Se especializa en drenaje linfático, masajes deportivos y de relajación, ventosas, masajes prenatales y suecos, terapia infrarroja y terapia de luz roja.",
+          "imageURI": "/naomi-barragan.jpg"
+        },
+        {
           "name": "Diane Allen",
           "title": "Masaje neonatal y apoyo durante el cuarto trimestre",
           "text": "Diane Allen completó recientemente su doctorado en terapia ocupacional. Como proveedora de confianza en Tampa General durante más de 35 años, incluida su experiencia en la UCIN, Diane aporta una perspectiva centrada en la familia a los servicios de masaje neonatal y apoyo durante el cuarto trimestre de Grace Haven Medical.",
           "imageURI": "/diane-allen.jpg"
-        },
-        {
-          "name": "Arlyn Sieg",
-          "title": "Especialista en salud masculina",
-          "text": "Arlyn Sieg se especializa en ayudar a los pacientes a explorar los servicios de péptidos, GLP-1, TRT, EMS y desintoxicación iónica de pies de Grace Haven Medical. Está comprometido con una educación clara y una experiencia atenta y centrada en el servicio.",
-          "imageURI": "/arlyn-sieg.jpg"
         },
         {
           "name": "Frances Anell Nicole",
