@@ -1259,6 +1259,7 @@
         {
           "name": "Suzy Dahdal",
           "title": "APRN",
+          "text": "Suzy Dahdal, APRN, se especializa en inyecciones articulares de PRP, bienestar hormonal para hombres y mujeres, y servicios de bienestar sexual dentro de las ofertas de atención aprobadas de Grace Haven Medical.",
           "imageURI": "/suzy-profile.png"
         },
         {
@@ -1269,7 +1270,8 @@
         },
         {
           "name": "Dru Miranda",
-          "title": "Terapeuta de masaje licenciado",
+          "title": "Terapeuta de masaje",
+          "text": "Dru Miranda es terapeuta de masaje y ofrece masajes de relajación, estiramiento, ventosas, descompresión, deportivos y de tejido profundo, junto con servicios relacionados de renovación corporal. Los servicios de masaje se brindan bajo la licencia de establecimiento de masaje de Grace Haven Medical MM48198.",
           "imageURI": "/dru-miranda.jpg"
         },
         {
@@ -1281,6 +1283,7 @@
         {
           "name": "Arlyn Sieg",
           "title": "Especialista en salud masculina",
+          "text": "Arlyn Sieg se especializa en ayudar a los pacientes a explorar los servicios de péptidos, GLP-1, TRT, EMS y desintoxicación iónica de pies de Grace Haven Medical. Está comprometido con una educación clara y una experiencia atenta y centrada en el servicio.",
           "imageURI": "/arlyn-sieg.jpg"
         },
         {

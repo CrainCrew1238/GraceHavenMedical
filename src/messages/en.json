@@ -1227,6 +1227,7 @@
         {
           "name": "Suzy Dahdal",
           "title": "APRN",
+          "text": "Suzy Dahdal, APRN, specializes in PRP joint injections, male and female hormone wellness, and sexual wellness services within Grace Haven Medical’s approved care offerings.",
           "imageURI": "/suzy-profile.png"
         },
         {
@@ -1237,7 +1238,8 @@
         },
         {
           "name": "Dru Miranda",
-          "title": "Licensed Massage Therapist",
+          "title": "Massage Therapist",
+          "text": "Dru Miranda is a massage therapist offering relaxation, stretching, cupping, decompression, sports, and deep-tissue massage, along with related body-renewal services. Massage services are provided under Grace Haven Medical Massage Establishment License MM48198.",
           "imageURI": "/dru-miranda.jpg"
         },
         {
@@ -1249,6 +1251,7 @@
         {
           "name": "Arlyn Sieg",
           "title": "Men's Health Specialist",
+          "text": "Arlyn Sieg specializes in helping patients explore Grace Haven Medical’s peptide, GLP-1, TRT, EMS, and ionic foot detox services. He is committed to clear education and a thoughtful, service-centered experience.",
           "imageURI": "/arlyn-sieg.jpg"
         },
         {

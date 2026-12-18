@@ -9,7 +9,8 @@
     "start": "next start",
     "lint": "next lint",
     "test:nap": "node tests/site/canonical-nap.check.mjs",
-    "test:frances": "node tests/site/frances-profile.check.mjs"
+    "test:frances": "node tests/site/frances-profile.check.mjs",
+    "test:team-bios": "node tests/site/team-bios.check.mjs"
   },
   "dependencies": {
     "@formatjs/intl-localematcher": "^0.5.4",
