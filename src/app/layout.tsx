@@ -2,6 +2,7 @@ import { Metadata } from 'next';
 import { Raleway } from 'next/font/google';
 import Link from 'next/link';
 import Image from 'next/image';
+import Script from 'next/script';
 import * as React from 'react';
 import Container from 'react-bootstrap/Container';
 import Row from 'react-bootstrap/Row';
@@ -144,6 +145,12 @@ export default async function RootLayout({
             <div className="mt-5">&copy; 2025 Grace Haven Medical. All Rights Reserved.</div>
           </Container>
         </footer>
+        <Script
+          id="vagaro-connect-widget"
+          data-vcw
+          src="https://connect.vagaro.com/widget.js?bid=5Wyz~4HXr-jwd63oZu574g==&id=6b342adf2a1fb8008df950cf"
+          strategy="afterInteractive"
+        />
       </body>
     </html>
   );
